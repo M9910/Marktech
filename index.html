@@ -1,0 +1,1277 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050812">
+<meta name="description" content="Mark Tech Solutions - Professional website development, mobile applications, ERP systems, software engineering, graphic design, digital marketing and IT solutions in Kenya.">
+<link rel="icon" type="image/png" href="Mark Tech Solutions Logo.png">
+<title>Mark Tech Solutions | Technology Beyond Limits</title>
+
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+:root {
+ --bg:#050812;
+ --panel:#0b1222;
+ --blue:#087cff;
+ --cyan:#00c8ff;
+ --gold:#d9ad55;
+ --white:#f5f8ff;
+ --muted:#a1aec4;
+ --border:rgba(0,157,255,.2);
+}
+
+* {margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body {
+ background:var(--bg);
+ color:var(--white);
+ font-family:'Inter',sans-serif;
+ overflow-x:hidden;
+}
+a {text-decoration:none;color:inherit}
+button {font-family:inherit;cursor:pointer}
+.container {width:min(1150px,90%);margin:auto}
+.gold {color:var(--gold)}
+.blue {color:var(--cyan)}
+section {padding:95px 0;scroll-margin-top:80px}
+
+/* BACKGROUND */
+
+body:before {
+ content:"";
+ position:fixed;
+ inset:0;
+ z-index:-2;
+ background:
+ radial-gradient(circle at 15% 20%,rgba(0,95,255,.15),transparent 30%),
+ radial-gradient(circle at 85% 60%,rgba(0,180,255,.09),transparent 30%),
+ linear-gradient(135deg,#050812,#080e1c,#030611);
+}
+#particles {
+ position:fixed;
+ inset:0;
+ z-index:-1;
+ pointer-events:none;
+ overflow:hidden;
+}
+.particle {
+ position:absolute;
+ width:3px;height:3px;
+ background:var(--cyan);
+ border-radius:50%;
+ opacity:.45;
+ animation:float 8s infinite ease-in-out;
+}
+@keyframes float {
+ 0%,100%{transform:translateY(0);opacity:.2}
+ 50%{transform:translateY(-100px);opacity:.8}
+}
+@keyframes glow {
+ 0%,100%{box-shadow:0 0 10px rgba(0,145,255,.2)}
+ 50%{box-shadow:0 0 30px rgba(0,145,255,.55)}
+}
+@keyframes pulse {
+ 0%,100%{opacity:.7}
+ 50%{opacity:1}
+}
+@keyframes spin {
+ to{transform:rotate(360deg)}
+}
+
+/* HEADER */
+
+header {
+ position:fixed;
+ top:0;left:0;width:100%;
+ z-index:1000;
+ background:rgba(4,8,18,.88);
+ backdrop-filter:blur(18px);
+ border-bottom:1px solid var(--border);
+}
+.nav {
+ min-height:76px;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:20px;
+}
+.brand {
+ display:flex;
+ align-items:center;
+ gap:12px;
+ font-family:'Orbitron',sans-serif;
+ font-weight:800;
+ letter-spacing:1px;
+ font-size:17px;
+}
+.logo {
+ width:44px;height:44px;
+ border:2px solid var(--gold);
+ border-radius:50%;
+ display:grid;place-items:center;
+ color:var(--gold);
+ font-size:17px;
+ box-shadow:0 0 17px rgba(217,173,85,.25);
+}
+.nav-links {
+ display:flex;
+ align-items:center;
+ gap:25px;
+}
+.nav-links a {
+ font-size:12px;
+ color:#c4d1e6;
+ transition:.3s;
+}
+.nav-links a:hover {color:var(--gold)}
+.nav-cta,.btn {
+ display:inline-flex;
+ align-items:center;
+ justify-content:center;
+ gap:10px;
+ border:1px solid var(--blue);
+ background:linear-gradient(120deg,#0759c8,#008cff);
+ color:white;
+ padding:13px 20px;
+ border-radius:7px;
+ font-weight:700;
+ font-size:12px;
+ transition:.3s;
+ box-shadow:0 0 20px rgba(0,120,255,.2);
+}
+.nav-cta:hover,.btn:hover {
+ transform:translateY(-4px);
+ box-shadow:0 0 25px rgba(0,150,255,.55);
+}
+.btn-gold {
+ background:linear-gradient(120deg,#a77a2d,#e6c36f);
+ color:#07101c;
+ border:0;
+}
+.menu-btn {
+ display:none;
+ color:var(--gold);
+ background:none;
+ border:0;
+ font-size:24px;
+}
+
+/* HERO */
+
+.hero {
+ min-height:100vh;
+ display:flex;
+ align-items:center;
+ padding-top:115px;
+ position:relative;
+}
+.hero-grid {
+ display:grid;
+ grid-template-columns:1.1fr .9fr;
+ gap:50px;
+ align-items:center;
+}
+.eyebrow {
+ display:inline-flex;
+ align-items:center;
+ gap:10px;
+ color:var(--gold);
+ border:1px solid rgba(217,173,85,.35);
+ padding:9px 15px;
+ border-radius:30px;
+ font-size:10px;
+ letter-spacing:2px;
+ margin-bottom:25px;
+ background:rgba(217,173,85,.05);
+}
+.dot {
+ width:7px;height:7px;
+ border-radius:50%;
+ background:#00e5a0;
+ box-shadow:0 0 12px #00e5a0;
+}
+.hero h1 {
+ font-family:'Orbitron',sans-serif;
+ font-size:clamp(35px,5vw,65px);
+ line-height:1.2;
+ margin-bottom:22px;
+}
+.hero h1 span {
+ color:var(--gold);
+ text-shadow:0 0 25px rgba(217,173,85,.2);
+}
+.hero p {
+ color:var(--muted);
+ line-height:1.9;
+ max-width:570px;
+ font-size:14px;
+ margin-bottom:30px;
+}
+.hero-buttons {
+ display:flex;
+ flex-wrap:wrap;
+ gap:15px;
+}
+.btn-outline {
+ background:transparent;
+ border:1px solid var(--gold);
+ color:var(--gold);
+}
+.hero-info {
+ display:flex;
+ gap:35px;
+ margin-top:48px;
+ flex-wrap:wrap;
+}
+.stat strong {
+ display:block;
+ font-family:'Orbitron',sans-serif;
+ font-size:23px;
+ color:var(--gold);
+}
+.stat small {color:var(--muted);font-size:10px}
+
+/* HERO VISUAL */
+
+.tech-visual {
+ min-height:400px;
+ display:grid;
+ place-items:center;
+ position:relative;
+}
+.orbit {
+ width:min(340px,75vw);
+ aspect-ratio:1;
+ border:1px solid rgba(0,160,255,.35);
+ border-radius:50%;
+ display:grid;
+ place-items:center;
+ position:relative;
+ animation:spin 25s linear infinite;
+}
+.orbit:before,.orbit:after {
+ content:"";
+ position:absolute;
+ border:1px solid rgba(217,173,85,.25);
+ border-radius:50%;
+ inset:25px;
+}
+.orbit:after {inset:60px;border-color:rgba(0,180,255,.35)}
+.orbit-icon {
+ width:130px;height:130px;
+ border-radius:25px;
+ background:linear-gradient(135deg,#092a57,#08101e);
+ border:1px solid var(--blue);
+ display:grid;
+ place-items:center;
+ font-size:58px;
+ color:var(--gold);
+ box-shadow:0 0 65px rgba(0,115,255,.4);
+ animation:glow 4s infinite;
+}
+.orbit-icon i {animation:spin 25s linear infinite reverse}
+.orbit-point {
+ position:absolute;
+ width:16px;height:16px;
+ background:var(--gold);
+ border-radius:50%;
+ box-shadow:0 0 20px var(--gold);
+}
+.point1 {top:40px;left:50%}
+.point2 {bottom:45px;right:15px;background:var(--cyan)}
+.point3 {left:0;top:50%}
+.visual-label {
+ position:absolute;
+ bottom:0;
+ color:var(--cyan);
+ font-family:'Orbitron',sans-serif;
+ font-size:10px;
+ letter-spacing:3px;
+}
+
+/* HEADINGS */
+
+.section-heading {text-align:center;margin-bottom:55px}
+.section-heading small {
+ color:var(--gold);
+ letter-spacing:3px;
+ font-size:10px;
+ font-weight:700;
+}
+.section-heading h2 {
+ font-family:'Orbitron',sans-serif;
+ font-size:clamp(24px,4vw,38px);
+ margin:15px 0;
+}
+.section-heading p {
+ color:var(--muted);
+ max-width:600px;
+ margin:auto;
+ font-size:13px;
+ line-height:1.8;
+}
+
+/* SERVICES */
+
+.services-grid {
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:20px;
+}
+.service-card {
+ padding:30px 25px;
+ background:linear-gradient(145deg,rgba(13,28,52,.9),rgba(7,12,24,.95));
+ border:1px solid var(--border);
+ border-radius:12px;
+ position:relative;
+ overflow:hidden;
+ transition:.35s;
+}
+.service-card:before {
+ content:"";
+ position:absolute;
+ width:150px;height:150px;
+ background:rgba(0,135,255,.09);
+ filter:blur(50px);
+ top:-70px;right:-60px;
+}
+.service-card:hover {
+ transform:translateY(-9px);
+ border-color:var(--gold);
+ box-shadow:0 15px 45px rgba(0,100,255,.12);
+}
+.service-icon {
+ width:55px;height:55px;
+ display:grid;place-items:center;
+ border:1px solid rgba(217,173,85,.4);
+ color:var(--gold);
+ background:rgba(217,173,85,.06);
+ border-radius:12px;
+ font-size:23px;
+ margin-bottom:22px;
+}
+.service-card h3 {font-size:16px;margin-bottom:13px}
+.service-card p {
+ color:var(--muted);
+ font-size:12px;
+ line-height:1.8;
+ margin-bottom:20px;
+}
+.service-card a {
+ font-size:11px;
+ color:var(--cyan);
+ font-weight:700;
+}
+
+/* ABOUT */
+
+.about-grid {
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:60px;
+ align-items:center;
+}
+.about-visual {
+ min-height:350px;
+ background:linear-gradient(135deg,#071e3c,#080c18);
+ border:1px solid var(--border);
+ border-radius:18px;
+ display:grid;
+ place-items:center;
+ position:relative;
+ overflow:hidden;
+}
+.about-visual i {
+ font-size:120px;
+ color:var(--gold);
+ text-shadow:0 0 40px rgba(217,173,85,.3);
+}
+.about-visual span {
+ position:absolute;
+ bottom:30px;
+ font-family:'Orbitron';
+ letter-spacing:3px;
+ font-size:12px;
+ color:var(--cyan);
+}
+.about-text h2 {
+ font-family:'Orbitron';
+ font-size:32px;
+ margin:15px 0 22px;
+}
+.about-text p {
+ color:var(--muted);
+ line-height:1.9;
+ font-size:13px;
+ margin-bottom:20px;
+}
+.check-list {list-style:none;margin:25px 0}
+.check-list li {
+ margin:15px 0;
+ font-size:12px;
+ color:#d7e4f6;
+}
+.check-list i {color:var(--gold);margin-right:10px}
+
+/* WHY CHOOSE US */
+
+.why-grid {
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:15px;
+}
+.why-card {
+ text-align:center;
+ padding:27px 16px;
+ background:var(--panel);
+ border:1px solid var(--border);
+ border-radius:10px;
+}
+.why-card i {font-size:28px;color:var(--gold);margin-bottom:18px}
+.why-card h3 {font-size:13px;margin-bottom:10px}
+.why-card p {font-size:11px;color:var(--muted);line-height:1.7}
+
+/* PORTFOLIO */
+
+.portfolio-grid {
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:20px;
+}
+.project {
+ background:var(--panel);
+ border:1px solid var(--border);
+ border-radius:12px;
+ overflow:hidden;
+ transition:.3s;
+}
+.project:hover {transform:translateY(-7px);border-color:var(--gold)}
+.project-image {
+ height:180px;
+ background:linear-gradient(135deg,#102d55,#050b18);
+ display:grid;
+ place-items:center;
+ color:var(--gold);
+ font-size:55px;
+}
+.project-info {padding:23px}
+.project-info small {color:var(--cyan);font-size:10px}
+.project-info h3 {margin:10px 0;font-size:16px}
+.project-info p {font-size:11px;color:var(--muted);line-height:1.8}
+.project-info a {display:inline-block;margin-top:15px;font-size:11px;color:var(--gold)}
+
+/* TRAINING */
+
+.training {
+ background:linear-gradient(120deg,rgba(0,80,180,.15),rgba(217,173,85,.06));
+ border-top:1px solid var(--border);
+ border-bottom:1px solid var(--border);
+}
+.training-grid {
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:40px;
+ align-items:center;
+}
+.training h2 {font-family:'Orbitron';font-size:30px;margin:15px 0}
+.training p {color:var(--muted);font-size:13px;line-height:1.9}
+.course-list {
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:12px;
+ margin-top:25px;
+}
+.course {
+ padding:17px;
+ border:1px solid var(--border);
+ background:rgba(5,12,25,.7);
+ border-radius:8px;
+ font-size:12px;
+}
+.course i {color:var(--gold);margin-right:9px}
+
+/* PRICING */
+
+.price-card {
+ max-width:650px;
+ margin:auto;
+ text-align:center;
+ padding:40px;
+ border:1px solid var(--gold);
+ border-radius:15px;
+ background:linear-gradient(145deg,#101b30,#070b15);
+ box-shadow:0 0 45px rgba(217,173,85,.08);
+}
+.price-card h3 {font-family:'Orbitron';font-size:20px}
+.price {
+ font-family:'Orbitron';
+ font-size:45px;
+ color:var(--gold);
+ margin:25px 0;
+}
+.price small {font-size:12px;color:var(--muted)}
+.price-card p {color:var(--muted);font-size:13px;line-height:1.9;margin-bottom:25px}
+
+/* CONTACT */
+
+.contact-grid {
+ display:grid;
+ grid-template-columns:.8fr 1.2fr;
+ gap:35px;
+}
+.contact-details,.contact-form {
+ padding:30px;
+ background:var(--panel);
+ border:1px solid var(--border);
+ border-radius:12px;
+}
+.contact-details h3,.contact-form h3 {
+ font-family:'Orbitron';
+ font-size:17px;
+ margin-bottom:25px;
+}
+.contact-item {
+ display:flex;
+ gap:15px;
+ margin:25px 0;
+ align-items:center;
+}
+.contact-item i {font-size:20px;color:var(--gold);width:25px}
+.contact-item small {display:block;color:var(--muted);font-size:10px;margin-bottom:5px}
+.contact-item strong {font-size:12px;overflow-wrap:anywhere}
+.contact-form input,.contact-form textarea,.contact-form select {
+ width:100%;
+ padding:15px;
+ background:#060c19;
+ border:1px solid var(--border);
+ color:white;
+ border-radius:7px;
+ margin-bottom:15px;
+ outline:none;
+ font-family:inherit;
+ font-size:12px;
+}
+.contact-form input:focus,.contact-form textarea:focus {
+ border-color:var(--blue);
+}
+.contact-form textarea {height:120px;resize:vertical}
+.contact-form .btn {width:100%}
+
+/* CTA */
+
+.cta {
+ text-align:center;
+ padding:65px 25px;
+ background:linear-gradient(120deg,#071a35,#0c1830);
+ border:1px solid var(--border);
+ border-radius:15px;
+}
+.cta h2 {font-family:'Orbitron';font-size:clamp(22px,4vw,34px);margin-bottom:20px}
+.cta p {color:var(--muted);font-size:13px;margin-bottom:25px}
+
+/* FOOTER */
+
+footer {
+ padding:55px 0 20px;
+ background:#030610;
+ border-top:1px solid var(--border);
+}
+.footer-grid {
+ display:grid;
+ grid-template-columns:1.3fr 1fr 1fr;
+ gap:35px;
+ margin-bottom:40px;
+}
+footer h3 {font-family:'Orbitron';font-size:15px;margin-bottom:20px;color:var(--gold)}
+footer p,footer a {color:var(--muted);font-size:11px;line-height:2.2}
+footer a:hover {color:var(--cyan)}
+.footer-links {display:flex;flex-direction:column}
+.socials {display:flex;gap:15px;margin-top:20px}
+.socials a {
+ width:37px;height:37px;
+ display:grid;place-items:center;
+ border:1px solid var(--border);
+ border-radius:50%;
+ color:var(--gold);
+}
+.copyright {
+ border-top:1px solid var(--border);
+ padding-top:20px;
+ text-align:center;
+ color:var(--muted);
+ font-size:10px;
+}
+
+/* FLOATING BUTTONS */
+
+.whatsapp {
+ position:fixed;
+ bottom:25px;right:23px;
+ width:55px;height:55px;
+ background:#16c96b;
+ border-radius:50%;
+ display:grid;place-items:center;
+ color:white;
+ font-size:27px;
+ z-index:900;
+ box-shadow:0 0 25px rgba(22,201,107,.4);
+ animation:glow 3s infinite;
+}
+.top-button {
+ position:fixed;
+ bottom:90px;right:29px;
+ width:42px;height:42px;
+ border-radius:50%;
+ border:1px solid var(--gold);
+ background:#0b1930;
+ color:var(--gold);
+ display:none;
+ z-index:900;
+}
+.reveal {
+ opacity:0;
+ transform:translateY(35px);
+ transition:all .8s ease;
+}
+.reveal.visible {opacity:1;transform:translateY(0)}
+
+/* RESPONSIVE */
+
+@media(max-width:900px) {
+ .nav-links {
+ position:absolute;
+ top:76px;left:0;width:100%;
+ background:#070d1b;
+ display:none;
+ flex-direction:column;
+ padding:25px;
+ border-bottom:1px solid var(--border);
+ }
+ .nav-links.active {display:flex}
+ .menu-btn {display:block}
+ .nav-cta {display:none}
+ .hero-grid,.about-grid,.training-grid,.contact-grid {grid-template-columns:1fr}
+ .tech-visual {min-height:340px}
+ .services-grid,.portfolio-grid {grid-template-columns:repeat(2,1fr)}
+ .why-grid {grid-template-columns:repeat(2,1fr)}
+ .footer-grid {grid-template-columns:1fr 1fr}
+}
+@media(max-width:550px) {
+ section {padding:70px 0}
+ .hero {padding-top:130px}
+ .hero h1 {font-size:36px}
+ .services-grid,.portfolio-grid {grid-template-columns:1fr}
+ .hero-info {gap:20px}
+ .course-list {grid-template-columns:1fr}
+ .footer-grid {grid-template-columns:1fr}
+ .price-card {padding:25px 15px}
+ .brand {font-size:13px}
+}
+
+/* PREMIUM TRAINING EXPERIENCE */
+.course-list {grid-template-columns:repeat(2,minmax(0,1fr));}
+.course {
+  display:flex; flex-direction:column; gap:12px; min-height:175px;
+  padding:22px; border:1px solid rgba(0,200,255,.22);
+  background:linear-gradient(145deg,rgba(12,31,58,.92),rgba(5,11,23,.96));
+  transition:transform .3s,border-color .3s,box-shadow .3s;
+}
+.course:hover {transform:translateY(-6px);border-color:var(--gold);box-shadow:0 14px 35px rgba(0,130,255,.14);}
+.course .course-top {display:flex;align-items:center;gap:12px;}
+.course .course-top i {font-size:23px;color:var(--gold);margin:0;}
+.course h3 {font-size:14px;line-height:1.4;}
+.course p {font-size:11px;color:var(--muted);line-height:1.7;margin:0;}
+.course .course-meta {display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:#dbe8fa;font-size:10px;}
+.course .course-link {margin-top:auto;color:var(--cyan);font-size:10px;font-weight:800;letter-spacing:.7px;}
+.training-intro-note {margin-top:18px;padding:15px 17px;border-left:3px solid var(--gold);background:rgba(217,173,85,.06);border-radius:0 8px 8px 0;color:#c5d3e8;font-size:11px;line-height:1.8;}
+@media(max-width:550px){.course-list{grid-template-columns:1fr}.course{min-height:0}}
+
+</style>
+</head>
+
+<body>
+
+<div id="particles"></div>
+
+<header>
+ <div class="container nav">
+  <a href="#home" class="brand">
+    
+   <div class="logo">MT</div>
+   <div>MARK TECH <span class="gold">SOLUTIONS</span></div>
+  </a>
+
+  <nav class="nav-links" id="navLinks">
+   <a href="#home">HOME</a>
+   <a href="#about">ABOUT</a>
+   <a href="#services">SERVICES</a>
+   <a href="#portfolio">PROJECTS</a>
+   <a href="#training">TRAINING</a>
+   <a href="#contact">CONTACT</a>
+  </nav>
+
+  <a href="#contact" class="nav-cta">GET A QUOTE <i class="fas fa-arrow-right"></i></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open navigation"><i class="fas fa-bars"></i></button>
+ </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+ <div class="container hero-grid">
+  <div class="reveal">
+   <div class="eyebrow"><span class="dot"></span> INNOVATION • TECHNOLOGY • EXCELLENCE</div>
+
+   <h1>WE BUILD THE <span>FUTURE</span> OF TECHNOLOGY.</h1>
+
+   <p>
+    Welcome to Mark Tech Solutions — your all-in-one technology partner.
+    We transform ideas into powerful digital experiences through
+    innovative software, intelligent systems, creative design and
+    strategic digital solutions.
+   </p>
+
+   <div class="hero-buttons">
+    <a href="#services" class="btn btn-gold">EXPLORE SERVICES <i class="fas fa-arrow-right"></i></a>
+    <a href="#contact" class="btn btn-outline">START A PROJECT</a>
+   </div>
+
+   <div class="hero-info">
+    <div class="stat"><strong>24/7</strong><small>CLIENT SUPPORT</small></div>
+    <div class="stat"><strong>ALL-IN-ONE</strong><small>TECH SOLUTIONS</small></div>
+    <div class="stat"><strong>100%</strong><small>DEDICATION</small></div>
+   </div>
+  </div>
+
+  <div class="tech-visual reveal">
+   <div class="orbit">
+    <div class="orbit-point point1"></div>
+    <div class="orbit-point point2"></div>
+    <div class="orbit-point point3"></div>
+    <div class="orbit-icon"><i class="fas fa-microchip"></i></div>
+   </div>
+   <div class="visual-label">ENGINEERING TOMORROW</div>
+  </div>
+ </div>
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+ <div class="container">
+  <div class="section-heading reveal">
+   <small>WHAT WE DO</small>
+   <h2>OUR <span class="gold">TECHNOLOGY</span> SERVICES</h2>
+   <p>Everything you need to establish, operate and grow in the digital world.</p>
+  </div>
+
+  <div class="services-grid">
+
+   <div class="service-card reveal">
+    <div class="service-icon"><i class="fas fa-globe"></i></div>
+    <h3>Website Development</h3>
+    <p>Modern, responsive, SEO-friendly business websites, portfolios, e-commerce platforms and custom web applications.</p>
+    <a href="website-development.html">EXPLORE SERVICE DETAILS →</a>
+   </div>
+
+   <div class="service-card reveal">
+    <div class="service-icon"><i class="fas fa-mobile-screen-button"></i></div>
+    <h3>Mobile App Development</h3>
+    <p>Innovative Android and cross-platform mobile applications designed to simplify business operations and customer experiences.</p>
+    <a href="mobile-app-development.html">EXPLORE SERVICE DETAILS →</a>
+   </div>
+
+   <div class="service-card reveal">
+    <div class="service-icon"><i class="fas fa-database"></i></div>
+    <h3>ERP & Management Systems</h3>
+    <p>Custom business management software, employee systems, inventory, bookings, sales, reporting and database solutions.</p>
+    <a href="erp-management-systems.html">EXPLORE SERVICE DETAILS →</a>
+   </div>
+
+   <div class="service-card reveal">
+    <div class="service-icon"><i class="fas fa-code"></i></div>
+    <h3>Software Development</h3>
+    <p>Custom software, desktop applications, automation tools, database-driven systems and intelligent digital solutions.</p>
+    <a href="software-development.html">EXPLORE SERVICE DETAILS →</a>
+   </div>
+
+   <div class="service-card reveal">
+    <div class="service-icon"><i class="fas fa-graduation-cap"></i></div>
+    <h3>Programming & ICT Training</h3>
+    <p>Practical Python, C++, HTML, CSS and programming lessons, including part-time software engineering classes for beginners.</p>
+    <a href="ict-training.html">EXPLORE SERVICE DETAILS →</a>
+   </div>
+
+   <div class="service-card reveal">
+    <div class="service-icon"><i class="fas fa-palette"></i></div>
+    <h3>Graphic Design & Animation</h3>
+    <p>Professional posters, business branding, logos, promotional graphics, animations and visual communication materials.</p>
+    <a href="graphic-design-animation.html">EXPLORE SERVICE DETAILS →</a>
+   </div>
+
+   <div class="service-card reveal">
+    <div class="service-icon"><i class="fas fa-bullhorn"></i></div>
+    <h3>Digital Marketing</h3>
+    <p>Social media marketing, content creation, promotional campaigns, audience growth and digital brand visibility.</p>
+    <a href="digital-marketing.html">EXPLORE SERVICE DETAILS →</a>
+   </div>
+
+   <div class="service-card reveal">
+    <div class="service-icon"><i class="fas fa-user-gear"></i></div>
+    <h3>Account Management</h3>
+    <p>Professional digital account management, business page administration, content scheduling and online presence management.</p>
+    <a href="account-management.html">EXPLORE SERVICE DETAILS →</a>
+   </div>
+
+   <div class="service-card reveal">
+    <div class="service-icon"><i class="fas fa-video"></i></div>
+    <h3>Video Editing & AI Content</h3>
+    <p>Professional video editing, promotional videos, motion graphics and AI-assisted content production.</p>
+    <a href="video-editing-ai-content.html">EXPLORE SERVICE DETAILS →</a>
+   </div>
+
+   <div class="service-card reveal">
+    <div class="service-icon"><i class="fas fa-laptop"></i></div>
+    <h3>Laptop & Computer Solutions</h3>
+    <p>Laptop sourcing and purchases, software installations, computer configuration, troubleshooting and IT support.</p>
+    <a href="laptop-computer-solutions.html">EXPLORE SERVICE DETAILS →</a>
+   </div>
+
+   <div class="service-card reveal">
+    <div class="service-icon"><i class="fas fa-magnifying-glass-chart"></i></div>
+    <h3>SEO & Digital Optimization</h3>
+    <p>Search engine optimization, website performance improvement, technical SEO and online discoverability.</p>
+    <a href="seo-digital-optimization.html">EXPLORE SERVICE DETAILS →</a>
+   </div>
+
+   <div class="service-card reveal">
+    <div class="service-icon"><i class="fas fa-headset"></i></div>
+    <h3>Technical Support & Consultation</h3>
+    <p>Technology consulting, project planning, software guidance, troubleshooting and ongoing technical assistance.</p>
+    <a href="technical-support-consultation.html">EXPLORE SERVICE DETAILS →</a>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+ <div class="container about-grid">
+  <div class="about-visual reveal">
+   <i class="fas fa-atom"></i>
+   <span>MARK TECH // INNOVATION SYSTEM</span>
+  </div>
+
+  <div class="about-text reveal">
+   <small class="gold">WHO WE ARE</small>
+   <h2>TECHNOLOGY WITH A <span class="gold">VISION.</span></h2>
+   <p>
+    Mark Tech Solutions is a technology and digital innovation brand
+    committed to helping individuals, startups, institutions and
+    businesses unlock their potential through technology.
+   </p>
+   <p>
+    From the first idea to the final product, we focus on creating
+    practical, affordable and modern solutions that make a difference.
+   </p>
+
+   <ul class="check-list">
+    <li><i class="fas fa-circle-check"></i> Innovative and customized solutions</li>
+    <li><i class="fas fa-circle-check"></i> Responsive and modern technologies</li>
+    <li><i class="fas fa-circle-check"></i> Affordable packages for businesses</li>
+    <li><i class="fas fa-circle-check"></i> Professional technical assistance</li>
+    <li><i class="fas fa-circle-check"></i> Free initial project consultation</li>
+   </ul>
+
+   <a href="#contact" class="btn btn-gold">WORK WITH US</a>
+  </div>
+ </div>
+</section>
+
+<!-- WHY US -->
+
+<section>
+ <div class="container">
+  <div class="section-heading reveal">
+   <small>THE MARK TECH ADVANTAGE</small>
+   <h2>WHY CHOOSE <span class="gold">US?</span></h2>
+   <p>We combine creativity, technical expertise and customer-focused service.</p>
+  </div>
+
+  <div class="why-grid">
+   <div class="why-card reveal">
+    <i class="fas fa-lightbulb"></i>
+    <h3>Innovation First</h3>
+    <p>Modern solutions built around your ideas and goals.</p>
+   </div>
+   <div class="why-card reveal">
+    <i class="fas fa-wallet"></i>
+    <h3>Affordable Services</h3>
+    <p>Flexible solutions for individuals and businesses.</p>
+   </div>
+   <div class="why-card reveal">
+    <i class="fas fa-shield-halved"></i>
+    <h3>Quality Focus</h3>
+    <p>Attention to detail and quality in every project.</p>
+   </div>
+   <div class="why-card reveal">
+    <i class="fas fa-clock"></i>
+    <h3>Reliable Support</h3>
+    <p>Assistance and communication whenever you need us.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="portfolio">
+ <div class="container">
+  <div class="section-heading reveal">
+   <small>OUR DIGITAL ECOSYSTEM</small>
+   <h2>FEATURED <span class="gold">PROJECTS</span></h2>
+   <p>Explore some of the digital platforms associated with our development work.</p>
+  </div>
+
+  <div class="portfolio-grid">
+
+   <div class="project reveal">
+    <div class="project-image"><i class="fas fa-car-side"></i></div>
+    <div class="project-info">
+     <small>AUTOMOTIVE PLATFORM</small>
+     <h3>DataCrate Motors</h3>
+     <p>An automotive website showcasing vehicle listings, enquiries and digital vehicle marketing.</p>
+     <a href="https://datacratemotors.co.ke" target="_blank" rel="noopener">VISIT WEBSITE →</a>
+    </div>
+   </div>
+
+   <div class="project reveal">
+    <div class="project-image"><i class="fas fa-spa"></i></div>
+    <div class="project-info">
+     <small>BEAUTY & WELLNESS</small>
+     <h3>The Manor Grooming & Spa</h3>
+     <p>A digital grooming and wellness platform with service presentation and booking functionality.</p>
+     <a href="https://manorspaandgrooming.co.ke" target="_blank" rel="noopener">VISIT WEBSITE →</a>
+    </div>
+   </div>
+
+   <div class="project reveal">
+    <div class="project-image"><i class="fas fa-leaf"></i></div>
+    <div class="project-info">
+     <small>HEALTH & NUTRITION</small>
+     <h3>AG Nutrition</h3>
+     <p>A product-focused digital platform for showcasing nutrition products and business enquiries.</p>
+     <a href="https://agnutrition.co.za" target="_blank" rel="noopener">VISIT WEBSITE →</a>
+    </div>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+<!-- TRAINING -->
+<section class="training" id="training">
+ <div class="container training-grid">
+  <div class="reveal">
+   <small class="gold">MARK TECH ACADEMY</small>
+   <h2>LEARN. CODE. <span class="gold">INNOVATE.</span></h2>
+   <p>Build practical technology skills through structured, beginner-friendly online virtual training. Explore a programme to view its fee, duration, learning approach and registration steps.</p>
+   <div class="training-intro-note"><strong class="gold">Learn from wherever you are.</strong><br>Our featured programmes are delivered through online virtual classes. Select a course to view full details and register your interest.</div>
+   <br>
+   <a href="training.html" class="btn btn-gold">EXPLORE ALL PROGRAMMES <i class="fas fa-arrow-right"></i></a>
+  </div>
+  <div class="course-list reveal">
+   <a class="course" href="training.html?course=python">
+    <div class="course-top"><i class="fab fa-python"></i><h3>Python Programming</h3></div>
+    <p>Start programming, understand core concepts and build practical Python projects.</p>
+    <div class="course-meta"><span><i class="far fa-clock"></i> 2 months</span><strong class="gold">KSh 8,000</strong></div>
+    <span class="course-link">VIEW COURSE DETAILS <i class="fas fa-arrow-right"></i></span>
+   </a>
+   <a class="course" href="training.html?course=html-css">
+    <div class="course-top"><i class="fab fa-html5"></i><h3>HTML & CSS</h3></div>
+    <p>Learn to structure and style responsive websites from the ground up.</p>
+    <div class="course-meta"><span><i class="far fa-clock"></i> 2 months</span><strong class="gold">KSh 6,000</strong></div>
+    <span class="course-link">VIEW COURSE DETAILS <i class="fas fa-arrow-right"></i></span>
+   </a>
+   <a class="course" href="training.html?course=software-engineering">
+    <div class="course-top"><i class="fas fa-laptop-code"></i><h3>Software Engineering</h3></div>
+    <p>Explore the software development process, problem-solving and project building.</p>
+    <div class="course-meta"><span><i class="far fa-clock"></i> 2.5 months</span><strong class="gold">KSh 10,000</strong></div>
+    <span class="course-link">VIEW COURSE DETAILS <i class="fas fa-arrow-right"></i></span>
+   </a>
+   <a class="course" href="https://wa.me/254741443097?text=Hello%20Mark%20Tech%20Solutions%2C%20I%20would%20like%20information%20about%20C%2B%2B%2C%20JavaScript%20and%20Database%20training." target="_blank" rel="noopener">
+    <div class="course-top"><i class="fas fa-code"></i><h3>Other Programming Courses</h3></div>
+    <p>Ask us about C++, JavaScript and Database Development training options.</p>
+    <div class="course-meta"><span>Ask for details</span><strong class="gold">Enquire</strong></div>
+    <span class="course-link">ENQUIRE ON WHATSAPP <i class="fas fa-arrow-right"></i></span>
+   </a>
+  </div>
+ </div>
+</section>
+
+<!-- PRICING -->
+
+<section id="pricing">
+ <div class="container">
+  <div class="section-heading reveal">
+   <small>START YOUR DIGITAL JOURNEY</small>
+   <h2>TRANSPARENT <span class="gold">PRICING</span></h2>
+   <p>Get professional digital solutions at competitive rates.</p>
+  </div>
+
+  <div class="price-card reveal">
+   <h3>BUSINESS WEBSITE PACKAGE</h3>
+   <div class="price">KSh 15,000 – 30,000 <small> / package range</small></div>
+   <p>
+    Professional responsive business websites designed to establish
+    your online presence. Includes a customized layout, mobile
+    responsiveness and essential SEO setup.
+    Final pricing depends on the project requirements.
+   </p>
+   <a href="#contact" class="btn btn-gold">REQUEST A WEBSITE QUOTE</a>
+  </div>
+ </div>
+</section>
+
+<!-- CTA -->
+
+<section>
+ <div class="container">
+  <div class="cta reveal">
+   <small class="gold">YOUR IDEA. OUR TECHNOLOGY.</small>
+   <h2>HAVE A PROJECT IN <span class="gold">MIND?</span></h2>
+   <p>Let's turn your vision into a powerful digital solution.</p>
+   <a href="https://wa.me/254741443097?text=Hello%20Mark%20Tech%20Solutions%2C%20I%20would%20like%20to%20discuss%20a%20project." class="btn btn-gold" target="_blank" rel="noopener">
+    <i class="fab fa-whatsapp"></i> TALK TO OUR TEAM
+   </a>
+  </div>
+ </div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+ <div class="container">
+  <div class="section-heading reveal">
+   <small>LET'S CONNECT</small>
+   <h2>CONTACT <span class="gold">MARK TECH</span></h2>
+   <p>Tell us what you need. We are ready to help you move forward.</p>
+  </div>
+
+  <div class="contact-grid">
+   <div class="contact-details reveal">
+    <h3>GET IN TOUCH</h3>
+
+    <div class="contact-item">
+     <i class="fas fa-phone"></i>
+     <div><small>CALL / WHATSAPP</small><strong>+254 741 443 097</strong></div>
+    </div>
+
+    <div class="contact-item">
+     <i class="fas fa-envelope"></i>
+     <div><small>EMAIL</small><strong>marknzioka8@gmail.com</strong></div>
+    </div>
+
+    <div class="contact-item">
+     <i class="fas fa-globe"></i>
+     <div><small>OUR WEBSITE</small><strong>marktechsolutions.co.ke</strong></div>
+    </div>
+
+    <div class="contact-item">
+     <i class="fas fa-clock"></i>
+     <div><small>AVAILABILITY</small><strong>24/7 Online Enquiries</strong></div>
+    </div>
+   </div>
+
+   <form class="contact-form reveal" id="contactForm">
+    <h3>SEND AN ENQUIRY</h3>
+
+    <input type="text" id="name" placeholder="Your full name" required>
+    <input type="email" id="email" placeholder="Your email address" required>
+
+    <select id="service" required>
+     <option value="">Select a service</option>
+     <option>Website Development</option>
+     <option>Mobile App Development</option>
+     <option>ERP & Management Systems</option>
+     <option>Software Development</option>
+     <option>Mark Tech Academy / Training Registration</option>
+     <option>Graphic Design & Animation</option>
+     <option>Digital Marketing</option>
+     <option>Video Editing & AI Content</option>
+     <option>Laptop & IT Support</option>
+     <option>Other Enquiry</option>
+    </select>
+
+    <textarea id="message" placeholder="Tell us about your project..." required></textarea>
+
+    <button type="submit" class="btn btn-gold">
+     SEND ENQUIRY <i class="fas fa-paper-plane"></i>
+    </button>
+   </form>
+  </div>
+ </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+ <div class="container">
+  <div class="footer-grid">
+   <div>
+    <h3>MARK TECH SOLUTIONS</h3>
+    <p>
+     Technology beyond limits. Empowering businesses,
+     individuals and institutions through modern
+     software, innovation and digital solutions.
+    </p>
+    <div class="socials">
+     <a href="https://wa.me/254741443097" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+     <a href="mailto:marknzioka8@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+    </div>
+   </div>
+
+   <div>
+    <h3>QUICK LINKS</h3>
+    <div class="footer-links">
+     <a href="#home">Home</a>
+     <a href="#about">About Us</a>
+     <a href="#services">Our Services</a>
+     <a href="#portfolio">Our Projects</a>
+     <a href="#training">Training</a>
+     <a href="#contact">Contact</a>
+    </div>
+   </div>
+
+   <div>
+    <h3>OUR DIGITAL PROJECTS</h3>
+    <div class="footer-links">
+     <a href="https://datacratemotors.co.ke" target="_blank" rel="noopener">DataCrate Motors</a>
+     <a href="https://manorspaandgrooming.co.ke" target="_blank" rel="noopener">Manor Grooming & Spa</a>
+     <a href="https://agnutrition.co.za" target="_blank" rel="noopener">AG Nutrition</a>
+     <a href="mailto:marknzioka8@gmail.com">Business Enquiries</a>
+    </div>
+   </div>
+  </div>
+
+  <div class="copyright">
+   © <span id="year"></span> Mark Tech Solutions. All Rights Reserved.
+   <br>DESIGNED WITH INNOVATION & TECHNOLOGY.
+  </div>
+ </div>
+</footer>
+
+<a href="https://wa.me/254741443097?text=Hello%20Mark%20Tech%20Solutions%2C%20I%20need%20your%20services."
+ class="whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+ <i class="fab fa-whatsapp"></i>
+</a>
+
+<button class="top-button" id="topButton" aria-label="Back to top">
+ <i class="fas fa-arrow-up"></i>
+</button>
+
+<script>
+// MOBILE NAVIGATION
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+ navLinks.classList.toggle("active");
+ menuBtn.innerHTML = navLinks.classList.contains("active")
+ ? '<i class="fas fa-times"></i>'
+ : '<i class="fas fa-bars"></i>';
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+ link.addEventListener("click", () => {
+  navLinks.classList.remove("active");
+  menuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+ });
+});
+
+// PARTICLE BACKGROUND
+
+const particleContainer = document.getElementById("particles");
+
+for(let i=0;i<45;i++){
+ const particle = document.createElement("div");
+ particle.className="particle";
+ particle.style.left=Math.random()*100+"%";
+ particle.style.top=Math.random()*100+"%";
+ particle.style.animationDelay=Math.random()*8+"s";
+ particle.style.animationDuration=(5+Math.random()*8)+"s";
+ particleContainer.appendChild(particle);
+}
+
+// SCROLL ANIMATIONS
+
+const observer = new IntersectionObserver(entries => {
+ entries.forEach(entry => {
+  if(entry.isIntersecting){
+   entry.target.classList.add("visible");
+   observer.unobserve(entry.target);
+  }
+ });
+},{threshold:0.12});
+
+document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+
+// BACK TO TOP
+
+const topButton = document.getElementById("topButton");
+
+window.addEventListener("scroll",()=>{
+ topButton.style.display=window.scrollY>400?"grid":"none";
+});
+
+topButton.addEventListener("click",()=>{
+ window.scrollTo({top:0,behavior:"smooth"});
+});
+
+// FOOTER YEAR
+
+document.getElementById("year").textContent=new Date().getFullYear();
+
+// CONTACT FORM
+// Opens the user's email application with a prefilled enquiry.
+// This does not silently send or store an email.
+
+document.getElementById("contactForm").addEventListener("submit",function(e){
+ e.preventDefault();
+
+ const name=document.getElementById("name").value.trim();
+ const email=document.getElementById("email").value.trim();
+ const service=document.getElementById("service").value;
+ const message=document.getElementById("message").value.trim();
+
+ if(!name || !email || !service || !message){
+  alert("Please complete all fields.");
+  return;
+ }
+
+ const subject=encodeURIComponent("New Mark Tech Enquiry - "+service);
+
+ const body=encodeURIComponent(
+  "NEW MARK TECH SOLUTIONS ENQUIRY\n\n"+
+  "Name: "+name+"\n"+
+  "Email: "+email+"\n"+
+  "Service: "+service+"\n\n"+
+  "Message:\n"+message
+ );
+
+ window.location.href=
+ "mailto:marknzioka8@gmail.com?subject="+subject+"&body="+body;
+});
+</script>
+
+</body>
+</html>
